@@ -15,6 +15,20 @@
 */
 window.GALLERIES = [
   {
+    id: 'stretch-2026',
+    title: 'The Stretch 2026',
+    when: '2026',
+    where: 'Flagstaff, AZ',
+    blurb: 'Guest lectured about plantetary analogs for Dartmouth EAPS 2026 "The Stretch" educational program.',
+    photos: [
+      // { src: 'img/gallery/stretch-2026/01.jpeg', alt: 'Photo 1', caption: 'Stretch Photo 1' },
+         { src: 'img/gallery/stretch-2026/02.jpeg', alt: 'Photo 2', caption: 'Stretch Photo 2' },
+         { src: 'img/gallery/stretch-2026/03.jpeg', alt: 'Photo 3', caption: 'Stretch Photo 3' },
+         { src: 'img/gallery/stretch-2026/04.jpeg', alt: 'Photo 4', caption: 'Stretch Photo 4' },
+         { src: 'img/gallery/stretch-2026/05.jpeg', alt: 'Photo 5', caption: 'Stretch Photo 5' },
+    ]
+  },
+  {
     id: 'greenland-2025',
     title: 'Greenland',
     when: '2025',
@@ -22,6 +36,13 @@ window.GALLERIES = [
     blurb: 'Collected data on glacial and periglacial geomorphology for the Joint Science Education Project (JSEP) educational program.',
     photos: [
       // { src: 'img/gallery/greenland-2025/01.jpg', alt: '', caption: '' },
+         { src: 'img/gallery/greenland-2025/02.jpeg', alt: 'Photo 2', caption: ' Photo 2' },
+         { src: 'img/gallery/greenland-2025/03.jpeg', alt: 'Photo 3', caption: ' Photo 3' },
+         { src: 'img/gallery/greenland-2025/04.jpeg', alt: 'Photo 4', caption: ' Photo 4' },
+         { src: 'img/gallery/greenland-2025/05.jpeg', alt: 'Photo 5', caption: ' Photo 5' },
+         { src: 'img/gallery/greenland-2025/06.jpeg', alt: 'Photo 6', caption: ' Photo 6' },
+         { src: 'img/gallery/greenland-2025/07.jpeg', alt: 'Photo 7', caption: ' Photo 7' },
+         { src: 'img/gallery/greenland-2025/08.jpeg', alt: 'Photo 8', caption: ' Photo 8' },
     ]
   },
   {
@@ -32,6 +53,16 @@ window.GALLERIES = [
     blurb: 'Dartmouth\u2019s traverse field course, where I was a teaching assistant and field instructor.',
     photos: [
       // { src: 'img/gallery/stretch-2025/01.jpg', alt: '', caption: '' },
+         { src: 'img/gallery/stretch-2025/02.jpeg', alt: 'Photo 2', caption: ' Photo 2' },
+         { src: 'img/gallery/stretch-2025/03.jpeg', alt: 'Photo 3', caption: ' Photo 3' },
+         { src: 'img/gallery/stretch-2025/04.jpeg', alt: 'Photo 4', caption: ' Photo 4' },
+         { src: 'img/gallery/stretch-2025/05.jpeg', alt: 'Photo 5', caption: ' Photo 5' },
+         { src: 'img/gallery/stretch-2025/06.jpeg', alt: 'Photo 6', caption: ' Photo 6' },
+         { src: 'img/gallery/stretch-2025/07.jpeg', alt: 'Photo 7', caption: ' Photo 7' },
+         { src: 'img/gallery/stretch-2025/08.jpeg', alt: 'Photo 8', caption: ' Photo 8' },
+         { src: 'img/gallery/stretch-2025/09.jpeg', alt: 'Photo 9', caption: ' Photo 9' },
+         { src: 'img/gallery/stretch-2025/10.jpeg', alt: 'Photo 10', caption: ' Photo 10' },
+         { src: 'img/gallery/stretch-2025/11.jpeg', alt: 'Photo 11', caption: ' Photo 11' },
     ]
   },
   {
