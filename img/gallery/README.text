@@ -1,0 +1,4 @@
+Put field photos for each trip in this folder, for example:
+  img/gallery/iceland-2024/01.jpg
+Then list them in js/gallery-data.js with a caption for each photo.
+Tip: resize photos to about 1600 pixels on the long edge (under ~400 KB each) so the page loads fast.
