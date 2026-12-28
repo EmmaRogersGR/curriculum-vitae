@@ -1,28 +1,28 @@
 :root{
-  --ink:#1f262b;
-  --ink-soft:#4a565e;
-  --paper:#f2f4f1;
+  --ink:#2a1520;
+  --ink-soft:#6a5560;
+  --paper:#fcf5f8;
   --panel:#ffffff;
-  --line:#d3d9d4;
-  --basalt:#2b3a42;
-  --glacier:#1d6b75;
-  --glacier-dark:#14515a;
-  --sand:#c8a55f;
-  --iron:#a4553a;
-  --silt:#8da39a;
-  --focus:#b3541e;
+  --line:#ecd9e1;
+  --basalt:#4a1d33;
+  --glacier:#a3285a;
+  --glacier-dark:#7d1c45;
+  --sand:#d3a95f;
+  --iron:#e8b4c8;
+  --silt:#86707a;
+  --focus:#7d1c45;
 }
 @media (prefers-color-scheme:dark){
   :root{
-    --ink:#e6ebe8;
-    --ink-soft:#a9b5ae;
-    --paper:#161c20;
-    --panel:#1e262b;
-    --line:#33414a;
-    --basalt:#0f1417;
-    --glacier:#6cc0c9;
-    --glacier-dark:#8dd3da;
-    --focus:#f0a36e;
+    --ink:#f3e6ec;
+    --ink-soft:#c9b0bc;
+    --paper:#1a1217;
+    --panel:#251a21;
+    --line:#43303b;
+    --basalt:#2b0f1d;
+    --glacier:#f08fb2;
+    --glacier-dark:#f7b3cb;
+    --focus:#f4b8cf;
   }
 }
 *{box-sizing:border-box}
@@ -63,7 +63,7 @@ a:hover{color:var(--glacier-dark)}
 .site-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem}
 .site-nav a{
   font-family:"Archivo",system-ui,sans-serif;font-size:.98rem;
-  color:#dfe7e4;text-decoration:none;padding:.45rem .8rem;border-radius:4px;
+  color:#f6e6ed;text-decoration:none;padding:.45rem .8rem;border-radius:4px;
   display:block;
 }
 .site-nav a:hover{background:rgba(255,255,255,.12);color:#fff}
@@ -93,7 +93,7 @@ p{max-width:44rem}
 .btn.primary{background:var(--glacier);color:#fff}
 .btn.primary:hover{background:var(--glacier-dark);border-color:var(--glacier-dark)}
 @media (prefers-color-scheme:dark){
-  .btn.primary,.btn:hover{color:#10181b}
+  .btn.primary,.btn:hover{color:#1a0b13}
 }
 
 /* Section cards on home */
@@ -143,9 +143,9 @@ p{max-width:44rem}
 .toc a{font-family:"Archivo",system-ui,sans-serif;font-size:.9rem;text-decoration:none;border:1px solid var(--line);padding:.25rem .7rem;border-radius:999px;background:var(--panel)}
 .toc a:hover{border-color:var(--glacier)}
 
-footer.site-footer{background:var(--basalt);color:#c4cfca;font-size:.9rem}
+footer.site-footer{background:var(--basalt);color:#e3cdd7;font-size:.9rem}
 footer.site-footer .inner{max-width:64rem;margin:0 auto;padding:1.25rem}
-footer.site-footer a{color:#e8eeeb}
+footer.site-footer a{color:#fff}
 
 @media (max-width:760px){
   .hero{grid-template-columns:1fr}
@@ -211,3 +211,32 @@ dialog#lightbox button:hover{background:var(--glacier);color:#fff}
 
 /* Author lists */
 .entry .authors{font-size:.95rem;color:var(--ink-soft);margin:.3rem 0 .1rem}
+
+/* Focus ring that shows on the dark header and footer */
+.site-header :focus-visible,.site-footer :focus-visible{outline-color:#fff}
+
+/* Slideshows */
+.trip{margin-bottom:3rem}
+.trip h2{margin-top:2.5rem}
+.trip-meta{font-family:"Archivo",system-ui,sans-serif;font-size:.92rem;color:var(--ink-soft);margin:-.4rem 0 .6rem}
+.slideshow{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.75rem;max-width:52rem}
+.slideshow .frame{
+  position:relative;height:min(62vh,34rem);background:#1e1519;border-radius:3px;
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+}
+.slideshow .frame img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.nav-btn{
+  position:absolute;top:50%;transform:translateY(-50%);width:2.6rem;height:2.6rem;border-radius:50%;
+  border:0;background:rgba(0,0,0,.55);color:#fff;font-size:1.7rem;line-height:1;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;padding:0 0 .2rem;
+}
+.nav-btn:hover{background:rgba(0,0,0,.8)}
+.nav-btn.prev{left:.6rem}
+.nav-btn.next{right:.6rem}
+.slide-caption{margin:.7rem .2rem .5rem;font-size:.97rem;color:var(--ink);max-width:none;min-height:3em}
+.slide-caption .count{font-family:"Archivo",system-ui,sans-serif;font-size:.85rem;color:var(--ink-soft)}
+.thumbs{display:flex;gap:.4rem;overflow-x:auto;padding:.25rem .1rem .4rem}
+.thumb-btn{flex:0 0 auto;width:4.5rem;height:3.4rem;padding:0;border:2px solid transparent;border-radius:3px;background:var(--line);cursor:pointer;overflow:hidden;opacity:.7}
+.thumb-btn img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb-btn:hover{opacity:1}
+.thumb-btn[aria-current="true"]{border-color:var(--sand);opacity:1}
