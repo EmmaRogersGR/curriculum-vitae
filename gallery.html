@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gallery | Emma Gehringer</title>
+  <title>Gallery | Emma R. Gehringer</title>
   <meta name="description" content="Field photos and science graphic designs.">
-  <meta name="author" content="Emma Gehringer">
+  <meta name="author" content="Emma R. Gehringer">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
   <header class="site-header">
     <div class="strata" aria-hidden="true"></div>
     <div class="bar">
-      <a class="brand" href="index.html">Emma Gehringer</a>
+      <a class="brand" href="index.html">Emma R. Gehringer</a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
       <ul>
@@ -33,41 +33,20 @@
   </header>
   <main>
     <h1>Gallery</h1>
-    <p class="lede">Field photos and designs. Select a photo to view it larger, then use the arrow keys to move through the set.</p>
-
-    <h2>In the field</h2>
-    <div class="photo-grid">
-      <figure><button type="button" class="thumb" data-full="img/IMG_8352.jpeg" data-cap="Field work on alluvial fans in a U-shaped valley in Iceland, July 2024."><img src="img/IMG_8352.jpeg" alt="Field work on alluvial fans in a U-shaped valley in Iceland" loading="lazy"></button><figcaption>Field work on alluvial fans in a U-shaped valley in Iceland, July 2024.</figcaption></figure>
-      <!-- To add a photo: copy the line above, change the file name, alt text, and caption (use the same caption in both places). -->
-    </div>
-
-    <h2>Designs</h2>
-    <div class="photo-grid">
-      <figure><button type="button" class="thumb" data-full="img/AtacamaMissionPatch.png" data-cap="Mission patch for Atacama Desert field work, January 2023."><img src="img/AtacamaMissionPatch.png" alt="Mission patch for the Atacama Desert field work" loading="lazy"></button><figcaption>Mission patch for Atacama Desert field work, January 2023.</figcaption></figure>
-      <figure><button type="button" class="thumb" data-full="img/Iceland_Patch.png" data-cap="Mission patch for Iceland field work, July 2024."><img src="img/Iceland_Patch.png" alt="Mission patch for the Iceland field work" loading="lazy"></button><figcaption>Mission patch for Iceland field work, July 2024.</figcaption></figure>
-      <figure><button type="button" class="thumb" data-full="img/Matt_Patch.png" data-cap="Design for Matt Maclay&rsquo;s master&rsquo;s thesis on the Old Man of the Mountain."><img src="img/Matt_Patch.png" alt="Design for a master&rsquo;s thesis on the Old Man of the Mountain" loading="lazy"></button><figcaption>Design for Matt Maclay&rsquo;s master&rsquo;s thesis on the Old Man of the Mountain.</figcaption></figure>
-      <figure><button type="button" class="thumb" data-full="img/2023_AGU_EPSP_Sticker.png" data-cap="Sticker for AGU&rsquo;s Earth and Planetary Surface Processes section, AGU 2023."><img src="img/2023_AGU_EPSP_Sticker.png" alt="AGU EPSP sticker design" loading="lazy"></button><figcaption>Sticker for AGU&rsquo;s Earth and Planetary Surface Processes section, AGU 2023.</figcaption></figure>
-    </div>
-
-    <dialog id="lightbox" aria-label="Photo viewer">
-      <button type="button" class="lb-close" aria-label="Close">Close</button>
-      <img id="lb-img" src="" alt="">
-      <p id="lb-cap"></p>
-      <div class="lb-nav">
-        <button type="button" id="lb-prev">Previous</button>
-        <button type="button" id="lb-next">Next</button>
-      </div>
-    </dialog>
-
+    <p class="lede">A photo slideshow for each field excursion, plus my science graphics. Use the arrows, thumbnails, or your keyboard&rsquo;s left and right keys to move through each set.</p>
+    <ul class="toc" id="gallery-toc"></ul>
+    <div id="galleries"></div>
+    <noscript><p class="note">The slideshows need JavaScript. Please enable it to see the photos.</p></noscript>
   </main>
   <footer class="site-footer">
     <div class="strata" aria-hidden="true"></div>
     <div class="inner">
-      Emma Gehringer (formerly Emma Rogers) &middot; Dept. of Earth and Planetary Sciences, Dartmouth College &middot;
+      Emma R. Gehringer (formerly Emma R. Rogers) &middot; Dept. of Earth and Planetary Sciences, Dartmouth College &middot;
       <a href="mailto:emma.rogers.gr@dartmouth.edu">emma.rogers.gr@dartmouth.edu</a>
     </div>
   </footer>
   <script src="js/nav.js"></script>
+  <script src="js/gallery-data.js"></script>
   <script src="js/gallery.js"></script>
 </body>
 </html>
