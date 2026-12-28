@@ -240,3 +240,6 @@ dialog#lightbox button:hover{background:var(--glacier);color:#fff}
 .thumb-btn img{width:100%;height:100%;object-fit:cover;display:block}
 .thumb-btn:hover{opacity:1}
 .thumb-btn[aria-current="true"]{border-color:var(--sand);opacity:1}
+
+/* Fill the slideshow frame whatever the photo's pixel size or rotation */
+.slideshow .frame img{width:100%;height:100%;max-width:none;max-height:none;object-fit:contain}
