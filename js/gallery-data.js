@@ -172,18 +172,5 @@ window.GALLERIES = [
       { src: 'img/gallery/wasatch-2021/04.jpeg', alt: 'Wasatch-Uinta Field Camp, June\u2013July 2021.', caption: 'Wasatch-Uinta Field Camp, June\u2013July 2021.' },
       { src: 'img/gallery/wasatch-2021/05.jpeg', alt: 'Wasatch-Uinta Field Camp, June\u2013July 2021.', caption: 'Wasatch-Uinta Field Camp, June\u2013July 2021.' }
     ]
-  },
-  {
-    id: 'designs',
-    title: 'Designs',
-    when: '',
-    where: '',
-    blurb: 'Mission patches and graphics for field expeditions, lab groups, and organizations. I am open to design inquiries.',
-    photos: [
-      { src: 'img/AtacamaMissionPatch.png', alt: 'Mission patch for the Atacama Desert field work', caption: 'Mission patch for Atacama Desert field work, January 2023.' },
-      { src: 'img/Iceland_Patch.png', alt: 'Mission patch for the Iceland field work', caption: 'Mission patch for Iceland field work, July 2024.' },
-      { src: 'img/Matt_Patch.png', alt: 'Design for a master\u2019s thesis on the Old Man of the Mountain', caption: 'Design for Matt Maclay\u2019s master\u2019s thesis on the Old Man of the Mountain.' },
-      { src: 'img/2023_AGU_EPSP_Sticker.png', alt: 'AGU EPSP sticker design', caption: 'Sticker for AGU\u2019s Earth and Planetary Surface Processes section, AGU 2023.' }
-    ]
   }
 ];
