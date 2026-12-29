@@ -111,7 +111,7 @@ window.GALLERIES = [
       { src: 'img/gallery/mojave-2024/01.jpeg', alt: 'Mojave Desert, March 2024.', caption: 'Emma setting up the table for some more pebble counts on Globe Fan.' },
       { src: 'img/gallery/mojave-2024/02.jpeg', alt: 'Mojave Desert, March 2024.', caption: 'Pebble counts, Emlid GPS cross section of the channel, and some drone imagery coverage of Lucy Gray Fan.' },
       { src: 'img/gallery/mojave-2024/03.jpeg', alt: 'Mojave Desert, March 2024.', caption: 'Eva (undergraduate researcher) conducting a pebble count in the ephemeral channels of Globe Fan.' },
-      { src: 'img/gallery/mojave-2024/04.jpeg', alt: 'Mojave Desert, March 2024.', caption: 'More pebble counts! Umbrella used to manage shadows in the pebble count photos. },
+      { src: 'img/gallery/mojave-2024/04.jpeg', alt: 'Mojave Desert, March 2024.', caption: 'More pebble counts! Umbrella used to manage shadows in the pebble count photos.' },
       { src: 'img/gallery/mojave-2024/05.jpeg', alt: 'Mojave Desert, March 2024.', caption: 'A desert storm rolling in on Lucy Gray Fan.' }
     ]
   },
