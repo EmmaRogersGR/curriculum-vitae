@@ -20,14 +20,14 @@ window.GALLERIES = [
     where: 'Nuuk and Kangerlussuaq',
     blurb: 'Collected data on glacial and periglacial geomorphology for the Joint Science Education Project (JSEP) educational program.',
     photos: [
-      { src: 'img/gallery/greenland-2025/01.JPG', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/02.jpg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/03.jpg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/04.jpg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/05.jpeg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/06.jpeg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/07.jpeg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' },
-      { src: 'img/gallery/greenland-2025/08.jpg', alt: 'Greenland, 2025.', caption: 'Greenland, 2025.' }
+      { src: 'img/gallery/greenland-2025/01.JPG', alt: 'Greenland, 2025.', caption: 'Emma photographing some cool periglacial geomorphology!' },
+      { src: 'img/gallery/greenland-2025/02.jpg', alt: 'Greenland, 2025.', caption: 'Garnets preserved in ancient terminal moraines of Russel Glacier.' },
+      { src: 'img/gallery/greenland-2025/03.jpg', alt: 'Greenland, 2025.', caption: 'Nuuk, Greenland.' },
+      { src: 'img/gallery/greenland-2025/04.jpg', alt: 'Greenland, 2025.', caption: 'The terminus of Russel Glacier, near Kangerlussuaq, Greenland.' },
+      { src: 'img/gallery/greenland-2025/05.jpeg', alt: 'Greenland, 2025.', caption: 'Walking on the Greenland Ice Sheet at Point 660.' },
+      { src: 'img/gallery/greenland-2025/06.jpeg', alt: 'Greenland, 2025.', caption: 'Kettle lakes and patterned ground.' },
+      { src: 'img/gallery/greenland-2025/07.jpeg', alt: 'Greenland, 2025.', caption: 'Emma at Russel Glacier with her trusty Nikon.' },
+      { src: 'img/gallery/greenland-2025/08.jpg', alt: 'Greenland, 2025.', caption: 'All layered up and protecting against the ice-glare on the ice sheet.' }
     ]
   },
   {
@@ -37,11 +37,11 @@ window.GALLERIES = [
     where: 'Flagstaff, Arizona',
     blurb: 'Invited instructor for Dartmouth\u2019s traverse field course.',
     photos: [
-      { src: 'img/gallery/stretch-2026/01.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'The Stretch: Flagstaff, November 2026.' },
-      { src: 'img/gallery/stretch-2026/02.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'The Stretch: Flagstaff, November 2026.' },
-      { src: 'img/gallery/stretch-2026/03.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'The Stretch: Flagstaff, November 2026.' },
-      { src: 'img/gallery/stretch-2026/04.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'The Stretch: Flagstaff, November 2026.' },
-      { src: 'img/gallery/stretch-2026/05.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'The Stretch: Flagstaff, November 2026.' }
+      { src: 'img/gallery/stretch-2026/01.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'Emma on the top of SP Crater, teaching students about cinder cone mapping.' },
+      { src: 'img/gallery/stretch-2026/02.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'The lava flow of SP Crater.' },
+      { src: 'img/gallery/stretch-2026/03.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'Hiking down into the Grand Canyon.' },
+      { src: 'img/gallery/stretch-2026/04.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'A quick pit stop at some Lava Tubes near Flagstaff, AZ to teach students about using Lava Tubes for space exploration.' },
+      { src: 'img/gallery/stretch-2026/05.jpeg', alt: 'The Stretch: Flagstaff, November 2026.', caption: 'A necessary alpine start to hike down to the Colorado River and back in one day.' }
     ]
   },
   {
@@ -51,17 +51,17 @@ window.GALLERIES = [
     where: 'Western U.S. and Canada',
     blurb: 'Dartmouth\u2019s traverse field course, where I was a teaching assistant and field instructor.',
     photos: [
-      { src: 'img/gallery/stretch-2025/01.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/02.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/03.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/04.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/05.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/06.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/07.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/08.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/09.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/10.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' },
-      { src: 'img/gallery/stretch-2025/11.JPG', alt: 'The Stretch, Fall 2025.', caption: 'The Stretch, Fall 2025.' }
+      { src: 'img/gallery/stretch-2025/01.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Emma teaching the students about the history of sedimentation and incision near Mono Lake, CA.' },
+      { src: 'img/gallery/stretch-2025/02.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Lunch Time at Convict Lake, learning about roof pendants and granitic plutons.' },
+      { src: 'img/gallery/stretch-2025/03.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Scouting the geologic mapping area at Henderson Mountain, WY.' },
+      { src: 'img/gallery/stretch-2025/04.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Teaching students about igneous mapping and porphyry rocks at a road cut in the Beartooth Mountains.' },
+      { src: 'img/gallery/stretch-2025/05.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Students enjoying colorful aspen fall foliage in Wyoming.' },
+      { src: 'img/gallery/stretch-2025/06.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Some shy Tetons near Jackson, WY.' },
+      { src: 'img/gallery/stretch-2025/07.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'The Tetons revealed!' },
+      { src: 'img/gallery/stretch-2025/08.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Learning about the history of water resource management on the Green River.' },
+      { src: 'img/gallery/stretch-2025/09.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Teaching the students about glacial erratics in Yosemite National Park.' },
+      { src: 'img/gallery/stretch-2025/10.jpeg', alt: 'The Stretch, Fall 2025.', caption: 'Really neat bedding at the Wilson Creek Formation near Mono Lake, CA.' },
+      { src: 'img/gallery/stretch-2025/11.JPG', alt: 'The Stretch, Fall 2025.', caption: 'Emma and a student making a controlled descent down a muddy field area.' }
     ]
   },
   {
@@ -71,14 +71,14 @@ window.GALLERIES = [
     where: 'Pica and San Pedro de Atacama',
     blurb: 'Alluvial fan stratigraphy, ground-penetrating radar, UAV imagery, and geochronology samples in a hyperarid Martian analog.',
     photos: [
-      { src: 'img/gallery/atacama-2024/01.jpg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/02.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/03.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/04.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/05.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/06.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/07.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' },
-      { src: 'img/gallery/atacama-2024/08.JPG', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Atacama Desert, Chile, December 2024.' }
+      { src: 'img/gallery/atacama-2024/01.jpg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Geo-Tourism near the Salar de Atacama, Chile.' },
+      { src: 'img/gallery/atacama-2024/02.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Selfie during some fixed-wing UAV mapping of a fossil salar in the Atacama Desert.' },
+      { src: 'img/gallery/atacama-2024/03.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'The active salar study site for our Exobiology study.' },
+      { src: 'img/gallery/atacama-2024/04.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Marisa Palucis, Wil Leavitt, and Chilean collaborator Max Amenabar doing some in-situ chemistry of the salar samples.' },
+      { src: 'img/gallery/atacama-2024/05.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Emma doing some stratigraphic logging of an ephemeral alluvial fan channel near Pica, Chile.' },
+      { src: 'img/gallery/atacama-2024/06.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'Cracked dragon eggs (boulders) among sand ripples on an ancient gravel bar near Pica, Chile.' },
+      { src: 'img/gallery/atacama-2024/07.jpeg', alt: 'Atacama Desert, Chile, December 2024.', caption: 'A view from above as Emma gets up close to analyze the sedimentary features of a stratigraphic section on the alluvial fan.' },
+      { src: 'img/gallery/atacama-2024/08.JPG', alt: 'Atacama Desert, Chile, December 2024.', caption: 'A bubbling hot spring in El Tatio, Chile.' }
     ]
   },
   {
