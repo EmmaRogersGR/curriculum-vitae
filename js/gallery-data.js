@@ -128,7 +128,7 @@ window.GALLERIES = [
       { src: 'img/gallery/svalbard-2023/04.jpeg', alt: 'Svalbard, October\u2013December 2023.', caption: 'Hiking on Longyearbyen glacier back towards the city after studying the glacier.' },
       { src: 'img/gallery/svalbard-2023/05.JPG', alt: 'Svalbard, October\u2013December 2023.', caption: 'Beautiful ice scallops and stalactites inside the ice caves of Longyearbyen glacier.' },
       { src: 'img/gallery/svalbard-2023/06.jpeg', alt: 'Svalbard, October\u2013December 2023.', caption: 'Hiking up to the plateau next to Longyearbyen in the last few days before polar night.' },
-      { src: 'img/gallery/svalbard-2023/07.JPG', alt: 'Svalbard, October\u2013December 2023.', caption: 'Couldn't resist having another northern lights photo on the line up!' }
+      { src: 'img/gallery/svalbard-2023/07.JPG', alt: 'Svalbard, October\u2013December 2023.', caption: 'Just had to have another northern lights photo in the line up!' }
     ]
   },
   {
